@@ -1,5 +1,7 @@
-Mini Project-Hardware
-Abstract 
+# Mini Project-Hardware
+
+**Abstract **
+
 Matthew Hormis 
 Zimo Wang
 
